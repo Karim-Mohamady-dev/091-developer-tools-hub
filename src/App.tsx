@@ -49,7 +49,7 @@ export default function App() {
               <p className="mono text-accent">{t('hero.eyebrow')}</p>
               <h1 className="mt-4 text-4xl leading-[1.05] sm:text-5xl">{t('hero.title')}</h1>
               <p className="mt-5 max-w-xl text-base leading-relaxed text-muted">{t('hero.subtitle')}</p>
-              <div className="mt-7"><LeadForm t={t} list={list} email={lead.email} setEmail={lead.email} error={lead.error} sent={lead.sent} submit={lead.submit} id="email-hero" label={t('form.button')} /></div>
+              <div className="mt-7"><LeadForm t={t} list={list} email={lead.email} setEmail={lead.setEmail} error={lead.error} sent={lead.sent} submit={lead.submit} id="email-hero" label={t('form.button')} /></div>
               <p className="mono mt-3 text-muted">{t('hero.proof')}</p>
               <p className="mt-6 text-sm text-muted">{t('hero.trust')} · {t('hero.caption')}</p>
             </div>
